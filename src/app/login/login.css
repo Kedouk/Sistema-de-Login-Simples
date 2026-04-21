@@ -1,0 +1,91 @@
+.pagina {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff69b4, #ff1493);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: #fff0f5;
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 8px 24px rgba(255, 20, 147, 0.3);
+  text-align: center;
+}
+
+h1 {
+  color: #c2185b;
+  margin-bottom: 6px;
+}
+
+.subtitulo {
+  color: #e91e8c;
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+}
+
+.campo {
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  color: #ad1457;
+  font-weight: bold;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 2px solid #f48fb1;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #fff;
+  color: #333;
+  box-sizing: border-box;
+  outline: none;
+  transition: border 0.2s;
+}
+
+input:focus {
+  border-color: #e91e8c;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #e91e8c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #c2185b;
+}
+
+.erro {
+  color: #b71c1c;
+  background: #fce4ec;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.dica {
+  margin-top: 16px;
+  color: #f06292;
+  font-size: 0.8rem;
+}

@@ -1,0 +1,22 @@
+<div class="pagina">
+  <div class="card">
+    <h1>Bem-vindo!</h1>
+    <p class="subtitulo">Faca login para continuar</p>
+
+    <div class="campo">
+      <label>E-mail</label>
+      <input type="email" [(ngModel)]="email" placeholder="admin@exemplo.com" />
+    </div>
+
+    <div class="campo">
+      <label>Senha</label>
+      <input type="password" [(ngModel)]="senha" placeholder="••••" />
+    </div>
+
+    <p class="erro" *ngIf="erro">{{ erro }}</p>
+
+    <button (click)="entrar()">Entrar</button>
+
+    <p class="dica">Use: admin&#64;exemplo.com / 1234</p>
+  </div>
+</div>
